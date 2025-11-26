@@ -19,6 +19,7 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  *
  */
+#pragma once
 
 /**
  * CNControls V15 for HMS434 with DUE pin assignments
@@ -90,7 +91,7 @@
 //
 // Fans
 //
-//#define FAN_PIN                              8
+//#define FAN0_PIN                             8
 
 //
 // Auto fans
@@ -118,7 +119,7 @@
 #define SD_SCK_PIN                            76
 #define SD_MISO_PIN                           74
 #define SD_MOSI_PIN                           75
-#define SDSS                                  53
+#define SD_SS_PIN                             53
 #define SD_DETECT_PIN                         40
 
 // Common I/O
