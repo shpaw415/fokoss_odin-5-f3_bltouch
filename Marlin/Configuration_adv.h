@@ -51,6 +51,9 @@
  */
 //#define CONFIG_EXPORT 105 // :[1:'JSON', 2:'config.ini', 3:'schema.json', 4:'schema.yml', 5:'Config.h']
 
+// Suppress "no user feedback" warning - TFT_LVGL_UI provides touch screen feedback
+#define NO_USER_FEEDBACK_WARNING
+
 //===========================================================================
 //============================= Thermal Settings ============================
 //===========================================================================
