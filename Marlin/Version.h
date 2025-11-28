@@ -28,20 +28,20 @@
 /**
  * Marlin release version identifier
  */
-//#define SHORT_BUILD_VERSION "2.1.3-beta3"
+#define SHORT_BUILD_VERSION "2.1.3 Release"
 
 /**
  * Verbose version identifier which should contain a reference to the location
  * from where the binary was downloaded or the source code was compiled.
  */
-//#define DETAILED_BUILD_VERSION SHORT_BUILD_VERSION
+#define DETAILED_BUILD_VERSION "2.1.3 Release Fokoos Odin-5 F3"
 
 /**
  * The STRING_DISTRIBUTION_DATE represents when the binary file was built,
  * here we define this default string as the date where the latest release
  * version was tagged.
  */
-//#define STRING_DISTRIBUTION_DATE "2025-06-23"
+#define STRING_DISTRIBUTION_DATE "2025-11-28"
 
 /**
  * The protocol for communication to the host. Protocol indicates communication
@@ -53,7 +53,7 @@
 /**
  * Defines a generic printer name to be output to the LCD after booting Marlin.
  */
-//#define MACHINE_NAME "3D Printer"
+#define MACHINE_NAME "Fokoos Odin-5 F3"
 
 /**
  * The SOURCE_CODE_URL is the location where users will find the Marlin Source
